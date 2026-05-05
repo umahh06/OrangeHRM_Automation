@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="OrangeHRM Automation Suite" verbose="2" parallel="none">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.TC001_LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Dashboard Tests">
+        <classes>
+            <class name="tests.TC002_DashboardTest"/>
+        </classes>
+    </test>
+
+    <test name="Employee Search Tests">
+        <classes>
+            <class name="tests.TC003_EmployeeSearchTest"/>
+        </classes>
+    </test>
+
+</suite>

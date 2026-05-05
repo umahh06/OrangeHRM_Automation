@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OrangeHRM Automation Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <test thread-count="5" name="Employee Search Tests(failed)" verbose="2">
+    <classes>
+      <class name="tests.TC003_EmployeeSearchTest">
+        <methods>
+          <include name="searchResetButtonTest"/>
+          <include name="loginAndGoToPIM"/>
+          <include name="tearDown"/>
+          <include name="searchNoResultsTest"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.TC003_EmployeeSearchTest -->
+    </classes>
+  </test> <!-- Employee Search Tests(failed) -->
+</suite> <!-- Failed suite [OrangeHRM Automation Suite] -->

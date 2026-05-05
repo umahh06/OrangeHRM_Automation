@@ -1,0 +1,5 @@
+# Created at 2026-04-29T11:58:44.921
+Boot Manifest-JAR contains absolute paths in classpath 'D:\TestNG\OrangeHRM_Automation\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="10" failed="4" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-29T18:29:48 IST" name="OrangeHRM Automation Suite" finished-at="2026-04-29T18:35:05 IST" duration-ms="317023">
+    <groups>
+    </groups>
+    <test started-at="2026-04-29T18:29:48 IST" name="Login Tests" finished-at="2026-04-29T18:31:29 IST" duration-ms="101533">
+      <class name="tests.TC001_LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:29:48 IST" name="setUp" finished-at="2026-04-29T18:29:55 IST" duration-ms="7770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginTest()[pri:1, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:29:55 IST" name="validLoginTest" description="Verify user can login with valid credentials" finished-at="2026-04-29T18:30:05 IST" duration-ms="9968" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:05 IST" name="tearDown" finished-at="2026-04-29T18:30:06 IST" duration-ms="1024" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLoginTest status=SUCCESS method=TC001_LoginTest.validLoginTest()[pri:1, instance:tests.TC001_LoginTest@72057ecf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:06 IST" name="setUp" finished-at="2026-04-29T18:30:08 IST" duration-ms="1961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginTest()[pri:2, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:08 IST" name="invalidLoginTest" description="Verify error message with wrong password" finished-at="2026-04-29T18:30:17 IST" duration-ms="8551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:17 IST" name="tearDown" finished-at="2026-04-29T18:30:18 IST" duration-ms="1174" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLoginTest status=SUCCESS method=TC001_LoginTest.invalidLoginTest()[pri:2, instance:tests.TC001_LoginTest@72057ecf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:18 IST" name="setUp" finished-at="2026-04-29T18:30:20 IST" duration-ms="2397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyFieldsLoginTest()[pri:3, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:20 IST" name="emptyFieldsLoginTest" description="Verify validation when username and password are empty" finished-at="2026-04-29T18:30:28 IST" duration-ms="7550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFieldsLoginTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:28 IST" name="tearDown" finished-at="2026-04-29T18:30:29 IST" duration-ms="537" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=emptyFieldsLoginTest status=SUCCESS method=TC001_LoginTest.emptyFieldsLoginTest()[pri:3, instance:tests.TC001_LoginTest@72057ecf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:29 IST" name="setUp" finished-at="2026-04-29T18:30:31 IST" duration-ms="2287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="forgotPasswordTest()[pri:4, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:30:31 IST" name="forgotPasswordTest" description="Verify Forgot Password link navigates correctly" finished-at="2026-04-29T18:31:02 IST" duration-ms="31276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPasswordTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:31:02 IST" name="tearDown" finished-at="2026-04-29T18:31:03 IST" duration-ms="657" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=forgotPasswordTest status=SUCCESS method=TC001_LoginTest.forgotPasswordTest()[pri:4, instance:tests.TC001_LoginTest@72057ecf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:31:03 IST" name="setUp" finished-at="2026-04-29T18:31:04 IST" duration-ms="1505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutTest()[pri:5, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:31:04 IST" name="logoutTest" description="Verify user can logout successfully" finished-at="2026-04-29T18:31:28 IST" duration-ms="24042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC001_LoginTest@72057ecf]" started-at="2026-04-29T18:31:28 IST" name="tearDown" finished-at="2026-04-29T18:31:29 IST" duration-ms="702" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logoutTest status=SUCCESS method=TC001_LoginTest.logoutTest()[pri:5, instance:tests.TC001_LoginTest@72057ecf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC001_LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-29T18:31:29 IST" name="Dashboard Tests" finished-at="2026-04-29T18:33:09 IST" duration-ms="100369">
+      <class name="tests.TC002_DashboardTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:29 IST" name="setUp" finished-at="2026-04-29T18:31:31 IST" duration-ms="1579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:31 IST" name="loginFirst" finished-at="2026-04-29T18:31:43 IST" duration-ms="12637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="dashboardLoadedTest()[pri:1, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:43 IST" name="dashboardLoadedTest" description="Verify Dashboard page loads after login" finished-at="2026-04-29T18:31:49 IST" duration-ms="6091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardLoadedTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:49 IST" name="tearDown" finished-at="2026-04-29T18:31:50 IST" duration-ms="398" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=dashboardLoadedTest status=SUCCESS method=TC002_DashboardTest.dashboardLoadedTest()[pri:1, instance:tests.TC002_DashboardTest@55183b20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:50 IST" name="setUp" finished-at="2026-04-29T18:31:51 IST" duration-ms="1623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:51 IST" name="loginFirst" finished-at="2026-04-29T18:31:59 IST" duration-ms="7317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="dashboardWidgetsTest()[pri:2, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:31:59 IST" name="dashboardWidgetsTest" description="Verify dashboard contains widgets" finished-at="2026-04-29T18:32:06 IST" duration-ms="7021" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Dashboard should have at least one widget expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Dashboard should have at least one widget expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.TC002_DashboardTest.dashboardWidgetsTest(TC002_DashboardTest.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashboardWidgetsTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:06 IST" name="tearDown" finished-at="2026-04-29T18:32:07 IST" duration-ms="930" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=dashboardWidgetsTest status=FAILURE method=TC002_DashboardTest.dashboardWidgetsTest()[pri:2, instance:tests.TC002_DashboardTest@55183b20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:07 IST" name="setUp" finished-at="2026-04-29T18:32:09 IST" duration-ms="1815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:09 IST" name="loginFirst" finished-at="2026-04-29T18:32:21 IST" duration-ms="12970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="sidebarNavigationTest()[pri:3, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:21 IST" name="sidebarNavigationTest" description="Verify sidebar navigation menu items are present" finished-at="2026-04-29T18:32:26 IST" duration-ms="4967" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Sidebar should have navigation items expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Sidebar should have navigation items expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.TC002_DashboardTest.sidebarNavigationTest(TC002_DashboardTest.java:69)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sidebarNavigationTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:26 IST" name="tearDown" finished-at="2026-04-29T18:32:27 IST" duration-ms="500" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=sidebarNavigationTest status=FAILURE method=TC002_DashboardTest.sidebarNavigationTest()[pri:3, instance:tests.TC002_DashboardTest@55183b20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:27 IST" name="setUp" finished-at="2026-04-29T18:32:28 IST" duration-ms="1448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:28 IST" name="loginFirst" finished-at="2026-04-29T18:32:38 IST" duration-ms="10043" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="navigateToPIMTest()[pri:4, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:38 IST" name="navigateToPIMTest" description="Verify navigation to PIM module" finished-at="2026-04-29T18:32:50 IST" duration-ms="11152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToPIMTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:50 IST" name="tearDown" finished-at="2026-04-29T18:32:50 IST" duration-ms="485" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=navigateToPIMTest status=SUCCESS method=TC002_DashboardTest.navigateToPIMTest()[pri:4, instance:tests.TC002_DashboardTest@55183b20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:50 IST" name="setUp" finished-at="2026-04-29T18:32:52 IST" duration-ms="1821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginFirst()[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:32:52 IST" name="loginFirst" finished-at="2026-04-29T18:33:03 IST" duration-ms="10996" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginFirst -->
+        <test-method signature="navigateToLeaveTest()[pri:5, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:33:03 IST" name="navigateToLeaveTest" description="Verify navigation to Leave module" finished-at="2026-04-29T18:33:09 IST" duration-ms="5790" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToLeaveTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC002_DashboardTest@55183b20]" started-at="2026-04-29T18:33:09 IST" name="tearDown" finished-at="2026-04-29T18:33:09 IST" duration-ms="754" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=navigateToLeaveTest status=SUCCESS method=TC002_DashboardTest.navigateToLeaveTest()[pri:5, instance:tests.TC002_DashboardTest@55183b20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC002_DashboardTest -->
+    </test> <!-- Dashboard Tests -->
+    <test started-at="2026-04-29T18:33:09 IST" name="Employee Search Tests" finished-at="2026-04-29T18:35:05 IST" duration-ms="115072">
+      <class name="tests.TC003_EmployeeSearchTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:09 IST" name="setUp" finished-at="2026-04-29T18:33:11 IST" duration-ms="1422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToPIM()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:11 IST" name="loginAndGoToPIM" finished-at="2026-04-29T18:33:28 IST" duration-ms="17180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToPIM -->
+        <test-method signature="searchEmployeeByNameTest()[pri:1, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:28 IST" name="searchEmployeeByNameTest" description="Search employee by first name" finished-at="2026-04-29T18:33:32 IST" duration-ms="4422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchEmployeeByNameTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:32 IST" name="tearDown" finished-at="2026-04-29T18:33:33 IST" duration-ms="573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchEmployeeByNameTest status=SUCCESS method=TC003_EmployeeSearchTest.searchEmployeeByNameTest()[pri:1, instance:tests.TC003_EmployeeSearchTest@4562e04d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:33 IST" name="setUp" finished-at="2026-04-29T18:33:35 IST" duration-ms="1584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToPIM()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:35 IST" name="loginAndGoToPIM" finished-at="2026-04-29T18:33:54 IST" duration-ms="19617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToPIM -->
+        <test-method signature="employeeListDisplayedTest()[pri:2, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:54 IST" name="employeeListDisplayedTest" description="Verify employee list table is displayed" finished-at="2026-04-29T18:33:56 IST" duration-ms="1650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employeeListDisplayedTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:56 IST" name="tearDown" finished-at="2026-04-29T18:33:56 IST" duration-ms="540" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=employeeListDisplayedTest status=SUCCESS method=TC003_EmployeeSearchTest.employeeListDisplayedTest()[pri:2, instance:tests.TC003_EmployeeSearchTest@4562e04d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:56 IST" name="setUp" finished-at="2026-04-29T18:33:58 IST" duration-ms="1622" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToPIM()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:33:58 IST" name="loginAndGoToPIM" finished-at="2026-04-29T18:34:20 IST" duration-ms="21897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToPIM -->
+        <test-method signature="searchNoResultsTest()[pri:3, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:34:20 IST" name="searchNoResultsTest" description="Search with a name that gives no results" finished-at="2026-04-29T18:34:25 IST" duration-ms="4752" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Should show 'No Records Found' for unknown employee expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Should show 'No Records Found' for unknown employee expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.TC003_EmployeeSearchTest.searchNoResultsTest(TC003_EmployeeSearchTest.java:97)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchNoResultsTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:34:25 IST" name="tearDown" finished-at="2026-04-29T18:34:25 IST" duration-ms="666" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchNoResultsTest status=FAILURE method=TC003_EmployeeSearchTest.searchNoResultsTest()[pri:3, instance:tests.TC003_EmployeeSearchTest@4562e04d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:34:25 IST" name="setUp" finished-at="2026-04-29T18:34:27 IST" duration-ms="1678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="loginAndGoToPIM()[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:34:27 IST" name="loginAndGoToPIM" finished-at="2026-04-29T18:34:59 IST" duration-ms="32424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndGoToPIM -->
+        <test-method signature="searchResetButtonTest()[pri:4, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:34:59 IST" name="searchResetButtonTest" description="Verify Reset button clears search fields" finished-at="2026-04-29T18:35:04 IST" duration-ms="4410" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Search field should be empty after reset expected [] but found [TestEmployee]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Search field should be empty after reset expected [] but found [TestEmployee]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at tests.TC003_EmployeeSearchTest.searchResetButtonTest(TC003_EmployeeSearchTest.java:119)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchResetButtonTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC003_EmployeeSearchTest@4562e04d]" started-at="2026-04-29T18:35:04 IST" name="tearDown" finished-at="2026-04-29T18:35:05 IST" duration-ms="635" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchResetButtonTest status=FAILURE method=TC003_EmployeeSearchTest.searchResetButtonTest()[pri:4, instance:tests.TC003_EmployeeSearchTest@4562e04d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TC003_EmployeeSearchTest -->
+    </test> <!-- Employee Search Tests -->
+  </suite> <!-- OrangeHRM Automation Suite -->
+</testng-results>
